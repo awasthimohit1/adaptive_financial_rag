@@ -1,0 +1,28 @@
+# Python & uv
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.ruff_cache/
+
+# Heavy Data & Vector Storage (Keep data/eval_set.json tracked)
+data/raw_pdfs/
+data/parsed_md/
+data/*.jsonl
+qdrant_storage/
+
+# Model Caches
+.cache/
+huggingface/
+
+# Environment & Secrets
+.env
+.env.*
+
+# macOS & IDE
+.DS_Store
+.vscode/
+.idea/

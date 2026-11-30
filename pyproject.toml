@@ -1,0 +1,33 @@
+[project]
+name = "adaptive-financial-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "awasthimohit1", email = "awasthimohit15@gmail.com" }
+]
+requires-python = ">=3.9"
+dependencies = [
+    "arize-phoenix>=12.15.1",
+    "datasets>=4.5.0",
+    "docling>=2.69.1",
+    "flagembedding>=1.4.2",
+    "langchain-community>=0.3.31",
+    "langchain-core>=0.3.86",
+    "langchain-ollama>=0.3.10",
+    "langgraph>=0.6.11",
+    "openinference-instrumentation-langchain>=0.1.55",
+    "qdrant-client>=1.16.1",
+    "ragas>=0.4.4",
+    "streamlit>=1.50.0",
+]
+
+[project.scripts]
+adaptive-financial-rag = "adaptive_financial_rag:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv]
+package = false
