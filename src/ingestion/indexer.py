@@ -5,7 +5,7 @@ from langchain_text_splitters import MarkdownHeaderTextSplitter, RecursiveCharac
 from src.config import QDRANT_URL, COLLECTION_NAME, EMBEDDING_MODEL
 
 client = QdrantClient(url=QDRANT_URL)
-embed_model = BGEM3FlagModel(EMBEDDING_MODEL, use_fp16=True)
+embed_model = BGEM3FlagModel(EMBEDDING_MODEL, use_fp16=False, devices=["cpu"])
 
 
 def create_collection(collection_name: str = COLLECTION_NAME):
